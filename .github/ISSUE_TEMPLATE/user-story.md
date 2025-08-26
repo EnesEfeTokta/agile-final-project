@@ -1,21 +1,21 @@
 ---
 name: User Story
-about: Bu şablon, yeni bir kullanıcı hikayesi oluşturmak içindir.
+about: This template is for creating a new user story.
 title: ''
 labels: ''
 assignees: ''
 
 ---
 
-**As a** [rolü buraya yazın],
-**I need** [ihtiyacı/isteği buraya yazın],
-**So that** [bu isteğin getireceği faydayı buraya yazın].
+**As a**,
+**I need**,
+**So that**.
 
 ---
 
-### Acceptance Criteria (Kabul Kriterleri)
+### Acceptance Criteria
 
 ```gherkin
-Given [bir ön koşul veya başlangıç durumu],
-When [bir eylem gerçekleştirildiğinde],
-Then [beklenen sonuç].
+Given...,
+When...,
+Then...
